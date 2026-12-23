@@ -32,6 +32,8 @@ brew "mole"
 brew "unzip"
 brew "gzip"
 brew "xz"
+# Audio and video conversion
+brew "ffmpeg"
 # OpenAI coding agent
 cask "codex"
 # Launcher
