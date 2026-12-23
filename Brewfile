@@ -19,6 +19,9 @@ brew "fzf"
 brew "jq"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
+# Python and Go language servers
+brew "pyright"
+brew "gopls"
 # GitHub command-line tool
 brew "gh"
 # Open-source GitLab command-line tool
