@@ -45,8 +45,9 @@ cask "raycast"
 cask "zed"
 # Terminal emulator
 cask "ghostty"
-# Web browser
+# Web browsers
 cask "google-chrome"
+cask "google-chrome@beta"
 # Password manager
 cask "1password"
 # Command-line interface for 1Password
