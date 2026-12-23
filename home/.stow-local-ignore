@@ -1,0 +1,8 @@
+^/AGENTS\.md$
+^/\.config/herdr/[^/]*\.(log|sock)$
+^/\.config/herdr/session\.json$
+^/\.config/zed/prompts$
+^/\.config/git/\.gitconfig-(work|personal)$
+
+^\.DS_Store$
+^result(-.*)?$

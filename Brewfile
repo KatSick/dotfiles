@@ -1,11 +1,10 @@
+brew "stow"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
 # Working with Git via TUI
 brew "lazygit"
-brew "herdr"
-brew "tuicr"
 # Modern, maintained replacement for ls
 brew "eza"
 # Pluggable multi-language version manager
@@ -55,6 +54,12 @@ cask "tailscale-app"
 cask "orbstack"
 # The font everything renders in
 cask "font-hack-nerd-font"
+# simple downloading
 brew "wget"
+# messaging
 cask "discord"
+# drawing ui/ux
 cask "figma"
+cask "tinycast"
+# Stencil Tern manages OMP
+cask "stencil-tern"

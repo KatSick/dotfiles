@@ -47,3 +47,6 @@ alias co="codex"
 
 # local overrides
 source $HOME/.zshrc.local
+
+# bun completions
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
