@@ -1,3 +1,12 @@
 {
+  "reduce_motion": "off",
+  "link_target": "Browser",
+  "browser_agent_data": "shared",
+  "close_empty_sessions": false,
+  "material": "Solid",
+  "new_blocks": "Agent",
+  "keybinds": {
+    "cmd+r": "review_changes"
+  },
   "theme": "System"
 }

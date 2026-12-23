@@ -1,0 +1,30 @@
+setupVersion: 3
+browser:
+  tern: false
+  cmux: false
+  relayBrowser: chrome-beta
+  relay: true
+  webkit: false
+  headless: true
+dev:
+  autoqaConsent: granted
+  autoqa: false
+task:
+  isolation:
+    enabled: true
+    commits: ai
+  autoParallel: off
+  eager: preferred
+  enableEffort: true
+  enableLsp: true
+worktree:
+  cleanSource: true
+  onStart: ask
+disassembler:
+  backend: none
+isolation:
+  backend: apfs
+astGrep:
+  enabled: true
+generate_image:
+  enabled: true
