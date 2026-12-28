@@ -26,7 +26,7 @@ place. **Cleanup only removes packages.** Skip it during setup.
 ## 2. Sync configs
 
 GNU Stow links individual files from [home/](home/) into your home directory.
-Keep the checkout at a stable path such as `~/dotfiles`. Moving or deleting it
+Keep the checkout at a stable path such as `~/git/personal/dotfiles`. Moving or deleting it
 breaks the links.
 
 Preview the changes from the repository root.
