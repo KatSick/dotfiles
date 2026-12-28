@@ -69,3 +69,10 @@ cask "figma"
 cask "tinycast"
 # Stencil Tern manages OMP
 cask "stencil-tern"
+# Android SDK and emulator management
+tap "android/tap"
+cask "android/tap/android-cli"
+# Browser automation CLI for AI agents
+brew "agent-browser"
+# Bazel version manager
+brew "bazelisk"
