@@ -3,6 +3,7 @@ brew "stow"
 brew "bat"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
 brew "btop"
+brew "git-lfs"
 # Working with Git via TUI
 brew "lazygit"
 # Modern, maintained replacement for ls
@@ -67,8 +68,6 @@ cask "discord"
 # drawing ui/ux
 cask "figma"
 cask "tinycast"
-# Stencil Tern manages OMP
-cask "stencil-tern"
 # Android SDK and emulator management
 tap "android/tap"
 cask "android/tap/android-cli"

@@ -1,5 +1,7 @@
 # generic
 export EDITOR="zed --wait"
+export HOMEBREW_NO_ENV_HINTS=1
+export PROTO_HOME="$HOME/.proto"
 
 # prompt (drop the user@host prefix that /etc/zshrc sets)
 PROMPT='%1~ %# '
@@ -10,9 +12,6 @@ export DISABLE_ERROR_REPORTING=1
 
 # context7
 export CTX7_TELEMETRY_DISABLED=1
-
-# proto
-eval "$(proto activate zsh)"
 
 # navigation
 alias ..="cd .."
@@ -36,14 +35,10 @@ alias gc="git checkout"
 alias gcm="git switch master"
 alias gcmm="git switch main"
 alias lg="lazygit"
-alias ze="zed ~/.zshrc"
+alias mr="glab mr view"
 
 # tools
-alias hh="herdr"
-alias rr="tuicr"
 alias ze="zed ~/.zshrc"
-alias cc="claude"
-alias co="codex"
 
 # local overrides
 source $HOME/.zshrc.local
@@ -63,3 +58,8 @@ esac
 # android
 export ANDROID_HOME="$HOME/Library/Android/sdk"
 export PATH="$PATH:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator"
+
+export PATH=/opt/homebrew/bin:$PATH
+
+# proto
+eval "$(proto activate zsh)"

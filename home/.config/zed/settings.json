@@ -1,4 +1,5 @@
 {
+  "disable_ai": true,
   "git_panel": {
     "tree_view": true
   },
@@ -14,8 +15,7 @@
     "dock": "left"
   },
   "cli_default_open_behavior": "new_window",
-  "disable_ai": true,
-  "icon_theme": "Zed (Default)",
+  "icon_theme": "VSCode Icons for Zed (Dark)",
   "telemetry": {
     "diagnostics": false,
     "metrics": false,

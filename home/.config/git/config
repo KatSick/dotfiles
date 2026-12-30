@@ -24,3 +24,9 @@
 
 [includeIf "gitdir/i:~/git/work/"]
 	path = ~/.config/git/.gitconfig-work
+
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true

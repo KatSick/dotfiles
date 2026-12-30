@@ -91,14 +91,22 @@ Edit [home/AGENTS.md](home/AGENTS.md) to update the shared instructions for
 Claude Code, Codex, and OpenCode. The package links each tool's filename to
 this file and skips `~/AGENTS.md`.
 
-After removing an entire directory from `home/`, use `--compat` to find
-stale links. This scans the whole target tree and can take longer.
-Review the preview before running the second command.
+After removing an entire directory from `home/`, check the corresponding
+paths in `$HOME` for stale links. For example:
 
 ```sh
-stow -nv --compat --no-folding -R -t "$HOME" home
-stow --compat --no-folding -R -t "$HOME" home
+readlink "$HOME/.config/tuicr/config.toml"
 ```
+
+Resolve relative targets from the directory containing the link. If the link
+points to the deleted file in this checkout, remove only that link with
+`unlink "$HOME/.config/tuicr/config.toml"`. Leave regular files and unrelated
+links alone. Then follow [Sync configs](#2-sync-configs).
+
+Reserve `--compat` for cases where you don't know which paths were removed.
+It scans your entire home directory, including caches and worktrees. The
+verbose preview can print `Ignoring an absolute symlink` for each unrelated
+absolute link it encounters. Those messages alone don't indicate a conflict.
 
 ## Optional Homebrew cleanup
 
