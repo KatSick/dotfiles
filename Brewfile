@@ -38,10 +38,6 @@ brew "gzip"
 brew "xz"
 # Audio and video conversion
 brew "ffmpeg"
-# OpenAI coding agent
-cask "codex"
-# Launcher
-cask "raycast"
 # Code editor
 cask "zed"
 # Terminal emulator
@@ -61,6 +57,8 @@ cask "tailscale-app"
 cask "orbstack"
 # The font everything renders in
 cask "font-hack-nerd-font"
+# video compression
+cask "handbrake-app"
 # simple downloading
 brew "wget"
 # messaging
