@@ -283,7 +283,7 @@
     "autoJoinNamedProvidersOnly": false,
     "meetingBrowser": null,
     "menuBar": "meetingTitle",
-    "menuBarUpcomingEvents": "today",
+    "menuBarUpcomingEvents": 5,
     "menuBarLinkedEventsOnly": true,
     "menuBarHidesWhenEmpty": true,
     "hideCurrentEventAfterMinutes": "never",
