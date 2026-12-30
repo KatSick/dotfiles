@@ -18,6 +18,10 @@ brew "fd"
 brew "fzf"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
+# YAML processing
+brew "yq"
+# Diagram generation
+brew "d2"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
 # Python and Go language servers
@@ -27,8 +31,17 @@ brew "gopls"
 brew "gh"
 # Open-source GitLab command-line tool
 brew "glab"
+# Run GitLab CI jobs locally
+brew "gitlab-ci-local"
+# HashiCorp Vault
+tap "hashicorp/tap"
+brew "hashicorp/tap/vault"
 # View disk space usage and delete unwanted data, fast
 brew "dua-cli"
+# Move files to the Trash
+brew "trash"
+# Run commands periodically
+brew "watch"
 # Deep clean and optimize your Mac
 brew "mole"
 # What proto unpacks downloaded toolchains with. unzip is keg-only, so Apple's
