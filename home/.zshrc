@@ -63,3 +63,6 @@ export PATH=/opt/homebrew/bin:$PATH
 
 # proto
 eval "$(proto activate zsh)"
+
+# Added by T3 Code
+export PATH="$PATH:$HOME/.local/bin"
